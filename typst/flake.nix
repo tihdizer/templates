@@ -32,6 +32,9 @@
           ];
 
           TYPST_FONT_PATHS = "${pkgs.corefonts}/share/fonts/truetype:${pkgs.liberation_ttf}/share/fonts/truetype";
+          shellHook = ''
+            unset SOURCE_DATE_EPOCH
+          '';
         };
       }
     );
